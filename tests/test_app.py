@@ -12,7 +12,7 @@ def test_root():
     assert response.status_code == 200
     assert response.json() == {
         "service": "jenkins-fastapi-demo",
-        "version": "1.0.0",
+        "version": "1.0.1",
     }
 
 
